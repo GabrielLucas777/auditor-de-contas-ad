@@ -1,0 +1,7 @@
+nome;login;email;departamento;ativo;ultimo_logon;criacao;senha_nunca_expira;ultima_troca_senha;grupos
+Ana Souza;ana.souza;ana.souza@empresa.local;Financeiro;True;2026-12-14 09:12:00;2023-03-01 10:00:00;False;2026-11-20 08:30:00;"Financeiro;VPN"
+Bruno Lima;bruno.lima;bruno.lima@empresa.local;Comercial;True;2026-06-10 14:00:00;2022-08-15 10:00:00;False;2026-10-01 09:00:00;Comercial
+Carla Mendes;carla.mendes;;RH;True;2026-12-15 08:00:00;2024-01-10 10:00:00;True;2025-01-05 09:00:00;RH
+Diego Rocha;diego.rocha;diego.rocha@empresa.local;TI;True;2026-12-15 11:00:00;2021-05-20 10:00:00;False;2026-12-01 09:00:00;"TI;Domain Admins"
+Elisa Prado;elisa.prado;elisa.prado@empresa.local;Operações;False;2025-09-01 10:00:00;2020-02-01 10:00:00;False;2025-08-01 09:00:00;"Operações;VPN"
+Fabio Nunes;fabio.nunes;;;True;;2026-01-20 10:00:00;False;2026-01-20 10:00:00;

@@ -39,14 +39,14 @@ Os limites de dias são configuráveis na linha de comando.
 2. Rode o auditor apontando para o CSV:
 
 ```bash
-PYTHONPATH=src python -m ad_auditor contas-ad.csv
+PYTHONPATH=src python -m auditor_ad contas-ad.csv
 ```
 
 No Windows, o equivalente é:
 
 ```powershell
 $env:PYTHONPATH = "src"
-python -m ad_auditor contas-ad.csv
+python -m auditor_ad contas-ad.csv
 ```
 
 3. Abra o relatório HTML gerado na pasta `reports`. Junto dele sai
@@ -56,7 +56,7 @@ python -m ad_auditor contas-ad.csv
 Para testar sem AD, use os dados sintéticos de laboratório:
 
 ```bash
-PYTHONPATH=src python -m ad_auditor examples/contas-exemplo.csv
+PYTHONPATH=src python -m auditor_ad exemplos/contas-exemplo.csv
 ```
 
 ## Exemplo de saída
@@ -77,24 +77,24 @@ e achados por severidade) e a tabela completa embaixo.
 ## Estrutura
 
 ```text
-src/ad_auditor/
-  reader.py   leitura do CSV exportado (aceita o formato do script e o cru do PowerShell)
-  rules.py    as 7 regras de auditoria, uma função por regra
-  report.py   relatório em CSV e HTML
-  cli.py      linha de comando e log de execução
-scripts/
+src/auditor_ad/
+  leitura.py   leitura do CSV exportado (aceita o formato do script e o cru do PowerShell)
+  regras.py    as 7 regras de auditoria, uma função por regra
+  relatorio.py   relatório em CSV e HTML
+  linha_de_comando.py      linha de comando e log de execução
+scripts_exportacao/
   Exportar-ContasAD.ps1   exportação somente leitura do AD
-examples/
+exemplos/
   contas-exemplo.csv      dados sintéticos de laboratório
-tests/
-  test_rules.py           um teste por regra, incluindo o que não pode gerar achado
-  test_reader.py          leitura de CSV, datas e grupos
+testes/
+  teste_regras.py           um teste por regra, incluindo o que não pode gerar achado
+  teste_leitura.py          leitura de CSV, datas e grupos
 ```
 
 ## Testes
 
 ```bash
-python -m pytest tests -q
+python -m pytest testes -q
 ```
 
 ## Limites honestos
